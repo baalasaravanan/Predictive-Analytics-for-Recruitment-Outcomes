@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+*.csv
+*.ipynb
+*.joblib
+*.cbm
+model.json
+results.json
+study.json
+*.env
